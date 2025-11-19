@@ -20,4 +20,26 @@
   "files.trimTrailingWhitespace": true,
   "window.zoomLevel": 0,
   "terminal.integrated.scrollback": 10000,
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000,
+  "[python]": {
+    "editor.tabSize": 4,
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "ms-python.python"
+  },
+  "[markdown]": {
+    "editor.wordWrap": "on",
+    "editor.quickSuggestions": {
+      "comments": true,
+      "strings": true,
+      "other": true
+    }
+  },
+  "files.watcherExclude": {
+    "**/.git/objects/**": true,
+    "**/node_modules/**": true,
+    "**/tmp/**": true
+  },
+  "editor.accessibilitySupport": "off",
+  "editor.smoothScrolling": false
 }
